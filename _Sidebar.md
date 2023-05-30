@@ -1,4 +1,4 @@
 Schedule
 
--Dev
--Test
+* Dev
+* Test
